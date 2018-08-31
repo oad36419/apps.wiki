@@ -6,6 +6,7 @@ It's created for some modern apparatus, for example Windows, Mac-OS, and Linux c
 Users can create editand share play lists and avenues on social networking, and make play lists together with other folks. Spotify provides access to over 3 5 million songs. At the time of July 2018, it had 180 million monthly active users, for example 83 million paying readers.
 
 ![](https://www.spotifypremiumapkfree.info/img/spot.png)
+Source: [https://www.spotifypremiumapkfree.info/img/spot.png](https://www.spotifypremiumapkfree.info/img/spot.png)
 
 Unlike actual or download earnings, which cover musicians a pre determined price a song or record sold, Spotify pays exemptions dependent on the range of musicians' flows as a percentage of music. It spreads approximately 70 percent of overall revenue to rightsholders, who subsequently pay musicians situated within their particular unusual arrangements.
  
